@@ -1,0 +1,5 @@
+{
+  "description": "LeetCode Master 150: an ordered 150-problem LeetCode study plan by topic (arrays, two pointers, sliding window, binary search, trees, graphs, dynamic programming) with tested Python solutions and a one-line key insight for every coding interview problem.",
+  "topics": ["leetcode-master", "leetcode", "leetcode-solutions", "leetcode-python", "coding-interview", "interview-preparation", "algorithms", "data-structures", "dynamic-programming", "python", "study-plan"],
+  "pages": true
+}
